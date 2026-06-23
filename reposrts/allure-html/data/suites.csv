@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","815","test_get_sorted_product","","2026-06-23","passed","2026-06-23","TestProductAPI","test_product_test","",""
+"","840","test_get_single_product_by_id","","2026-06-23","passed","2026-06-23","TestProductAPI","test_product_test","",""
